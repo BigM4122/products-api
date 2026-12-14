@@ -13,7 +13,7 @@ productRoutes.get("/", (req, res) => {
 
 productRoutes.post("/", (req, res) => {
   const newProduct = {
-    id: Date.now(),
+    id: products.length + 1,
     name: req.body.name,
     price: req.body.price,
   };
